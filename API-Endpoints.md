@@ -1,13 +1,7 @@
-Every endpoint begins with '/api/'.
+- [Authentication](#Authentication)
+- [Subjects](#Subjects)
 
-***
-
-[1. Authentication](#Authentication)
-
-[2. Subjects](#Subjects)
-
-
-***
+# Every endpoint begins with '/api/'.
 
 ## Authentication:
 
