@@ -2,6 +2,9 @@ Every endpoint begins with '/api/'.
 
 ***
 
+[1. Authentication](#Authentication)
+
+[2. Subjects](#Subjects)
 
 
 ***
@@ -28,7 +31,7 @@ nothing required
 
 returns role of the user: 'admin|teacher|student'
 
-## Subjects/Classes:
+## Subjects:
 
 ### 'subjects' GET
 
